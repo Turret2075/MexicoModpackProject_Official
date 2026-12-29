@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1aff2b59de2c4a0c96d6b848990b46af, type: 3}
+  m_Name: Overture
+  m_EditorClassIdentifier: 
+  teamNumber: 7421
+  teamName: Overture
+  robotImage: {fileID: 21300000, guid: 69b9c68a17a6ba0479fd781084a5639e, type: 3}
+  mainRobot:
+    displayName: Daytona
+    robotPrefab: {fileID: 5625352596829322111, guid: 86a882abc29dba24dab0cc1f861d2633,
+      type: 3}
+    mainMenuPrefab: {fileID: 1511442328884233779, guid: 4a6cc115dd9cbd641ab4ffaf150ee478,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 9051038542528776142, guid: 235782a8de6d7fd428e56a0c69633f9f,
+      type: 3}
+    preloadGamePiece: {fileID: 2185987706872048638, guid: 970bdf84a203d9a4b8dc602974341a07,
+      type: 3}
+    tutorialCards:
+    - {fileID: 6829736770845459078, guid: 25aaa8d83f3f9dc47bc55c7329d98c4f, type: 3}
+    - {fileID: 6829736770845459078, guid: d4c80147e8ed6e2418dec57598354d22, type: 3}
+    - {fileID: 6829736770845459078, guid: 54d3f9ad4ffd7c348a1bda13c9e3d04d, type: 3}
+  alternateRobots:
+  - displayName: Daytona Worlds
+    robotPrefab: {fileID: 5625352596829322111, guid: b8e360dd2f4af104491c5dcd0f22e937,
+      type: 3}
+    mainMenuPrefab: {fileID: 3125746478604829411, guid: 101a065ef20466d43be8ed401363f294,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 4513604729582064167, guid: 77da042f19dd9ed4e9fa9954107ba4d9,
+      type: 3}
+    preloadGamePiece: {fileID: 2185987706872048638, guid: 970bdf84a203d9a4b8dc602974341a07,
+      type: 3}
+    tutorialCards:
+    - {fileID: 6829736770845459078, guid: 5bd33d92141e25b40b69e8402d1b6069, type: 3}
+    - {fileID: 6829736770845459078, guid: d6891ef7653833741b6977a8500da3d4, type: 3}
+    - {fileID: 6829736770845459078, guid: 107bde9d50e43b54a8642bd0b04c3e5a, type: 3}
+    autoClimbs: 0
+  - displayName: Daytona 2.0
+    robotPrefab: {fileID: 1627221153509397327, guid: 4f52a4e5690a306429a67fc00d7aa60c,
+      type: 3}
+    mainMenuPrefab: {fileID: 438076787260347357, guid: abc9534c92fd84a45b674398125340cc,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 1641753395947215621, guid: ef6c8cc3009bc064f879c64ac3c07342,
+      type: 3}
+    preloadGamePiece: {fileID: 2185987706872048638, guid: 970bdf84a203d9a4b8dc602974341a07,
+      type: 3}
+    tutorialCards:
+    - {fileID: 6829736770845459078, guid: 68128cc48eab0ae4aab7faf6bc9b6586, type: 3}
+    - {fileID: 6829736770845459078, guid: cf24e984112f7b041a427ae5369710ee, type: 3}
+    - {fileID: 6829736770845459078, guid: 1763a5669c6357b4c9337e2854c3ee8c, type: 3}
+    autoClimbs: 0
+  autoClimbs: 0

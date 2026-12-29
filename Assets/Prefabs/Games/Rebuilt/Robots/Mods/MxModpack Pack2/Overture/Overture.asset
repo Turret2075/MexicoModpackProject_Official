@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be1409438a6844eea96767966da7413b, type: 3}
+  m_Name: Overture
+  m_EditorClassIdentifier: 
+  teamNumber: 7421
+  teamName: Overture
+  robotImage: {fileID: 21300000, guid: 69b9c68a17a6ba0479fd781084a5639e, type: 3}
+  mainRobot:
+    displayName: Shelby 1.0
+    robotPrefab: {fileID: 6432313615324500539, guid: 2a91e221bef64324887c6f3cd3044123,
+      type: 3}
+    mainMenuPrefab: {fileID: 782676318857700006, guid: 0983e8a427bc2ef448c706baef9cd6ab,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 6470394741336789481, guid: 36b8475628c1574469a2506f6674ce45,
+      type: 3}
+    preloadGamePiece: {fileID: 2886892246794840118, guid: 96adc4350dc09d942b6bf56af73710ca,
+      type: 3}
+    tutorialCards:
+    - {fileID: 239124337056223744, guid: 42c4acd209e3b86498bea747383b379c, type: 3}
+    - {fileID: 5481455637306154053, guid: 7cd61bb5f9c243645a93e3fc6773f4f4, type: 3}
+    - {fileID: 751670926477034896, guid: 5979ce6fa43fcbd4b82206b6ad5fa661, type: 3}
+  alternateRobots:
+  - displayName: Shelby 2.0
+    robotPrefab: {fileID: 2130631615984625994, guid: f9a0d41115265e24099ad7fefbf38a16,
+      type: 3}
+    mainMenuPrefab: {fileID: 8292811199778276266, guid: d33cb0cae042fce41b809190a5f78855,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 3354014776345023567, guid: 480fbd44c9d81eb42b71030f417f4e5b,
+      type: 3}
+    preloadGamePiece: {fileID: 2886892246794840118, guid: 96adc4350dc09d942b6bf56af73710ca,
+      type: 3}
+    tutorialCards:
+    - {fileID: 2012351673050225883, guid: d64c21b926da7fc4faae98e293d2d4af, type: 3}
+    - {fileID: 2586339781276823316, guid: ad3f6a687915ca643871d576e15e266e, type: 3}
+    - {fileID: 2104868793508517521, guid: 56430c242a2935a48aeb86c97c32a208, type: 3}
+  - displayName: Shelby 3.0
+    robotPrefab: {fileID: 8787279230001839408, guid: 89cf020ba2fe887448ca50d16dbbbf02,
+      type: 3}
+    mainMenuPrefab: {fileID: 1556850567973774773, guid: 7cf626eb768644b4d81b85efbdfa32a4,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 545377255164350017, guid: 883259801e8015844ae903e9c9b86642,
+      type: 3}
+    preloadGamePiece: {fileID: 2886892246794840118, guid: 96adc4350dc09d942b6bf56af73710ca,
+      type: 3}
+    tutorialCards:
+    - {fileID: 6829736770845459078, guid: aa89ec2ba22dac74287fca0c4ee0595d, type: 3}
+    - {fileID: 6829736770845459078, guid: d861c27335e247d4990c461baabd8cb5, type: 3}
+    - {fileID: 6829736770845459078, guid: 89844cbaba7216a41bb3c0b08e80724e, type: 3}
